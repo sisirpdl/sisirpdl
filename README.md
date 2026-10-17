@@ -4,7 +4,7 @@
   <img alt="sisirpdl's GitHub profile" src="dark_mode.svg" />
 </picture>
 
-## Hi, I'm Shishir 👋
+## Hi, I am Shi 👋
 📍 **South Dakota, US** | 🏆 **MIT Bitcoin Hackathon winner** | 💼 **Ex–Capital Services SWE intern**
 CS + AI @ Dakota State, graduating Dec 2026. I build where AI agents meet real money movement — looking for new-grad roles at early-stage startups.
 
