@@ -29,6 +29,6 @@ CS + AI @ Dakota State, graduating Dec 2026. I build where AI agents meet real m
   *My contribution:* assembled the concurrent inference pipeline (LLaMA 2 + Wav2Lip + TTS) in Docker; cut end-to-end latency 82% to under 1s.
 
 ## Work
-- 💳 **Capital Services** — SWE intern on production C#/.NET fraud, authorization & rewards systems (Fiserv, FICO Falcon) serving 1M+ cardholders across 6 bank clients. Rebuilt card-services health monitoring; shipped rewards features end-to-end; integrated Plaid for credit decisioning.
+- 💳 **Capital Services** — SWE intern on production C#/.NET fraud, authorization & rewards systems (Fiserv, FICO Falcon) serving 1M+ cardholders across multiple bank clients. Rebuilt card-services health monitoring; shipped rewards features end-to-end; integrated Plaid for credit decisioning.
 
 📫 shishirpoudel.edu@gmail.com · [LinkedIn](https://www.linkedin.com/in/sisirpdl) · [Portfolio](https://isometric-room-three.vercel.app/)
